@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.frankv1
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.flv
+.vscode/
+.idea/
